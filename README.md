@@ -1,6 +1,6 @@
 # Beyond State Capacity: Why Retrieval Breaks in Mamba
 
-This repository contains the experimental code accompanying the paper **Beyond State Capacity: Why Retrieval Breaks in Mamba**. It implements the evaluations, probes, and causal interventions reported in the paper, and writes raw results and diagnostic plots that can be used to regenerate the published figures.
+This repository contains the experimental code accompanying the paper **Beyond State Capacity: Why Retrieval Breaks in Mamba** (ICLR 2027). It implements the evaluations, probes, and causal interventions reported in the paper, and writes raw results and diagnostic plots that can be used to regenerate the published figures.
 
 ## Hardware Requirements
 
